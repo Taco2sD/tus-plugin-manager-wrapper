@@ -15,7 +15,7 @@ This project is not made by or affiliated with The Usual Suspects.
 
 ## Install
 
-1. Download `TUS Plugin Manager Setup.exe` from the [latest release](https://github.com/Taco2sD/tus-plugin-manager-wrapper/releases/latest).
+1. Download `TUS.Plugin.Manager.Setup.exe` from the [latest release](https://github.com/Taco2sD/tus-plugin-manager-wrapper/releases/latest).
 2. Run it and click **Next**, then **Install**. Setup needs an internet connection, because it downloads the Plugin Manager from GitHub.
 3. On the last page, leave **Open TUS Plugin Manager** ticked to start it right away.
 
